@@ -37,11 +37,11 @@
   - верните `quote-agent` и снимите галочку с `swe-bench` → DeepSeek выиграет с отрывом в 11 баллов (`290` против `279`).
 - [`suite_filter_audit.csv`](03-qwen-deepseek/suite_filter_audit.csv) — полный аудит всех 28 наборов: число задач, зачёты Qwen 4 и DeepSeek до и после фильтрации (`436/544`, `389/484`, `375/472`, `377/472`, `296/392`, `298/392`, RULER `9/12` vs `12/12`), версии оценщика (`scorer_version`) и `suite_sha256`.
 
-### 4. [`04-russian-vs-chinese/`](04-russian-vs-chinese/) — Российские модели против китайских
-- [`common_18_suites_criteria.csv`](04-russian-vs-chinese/common_18_suites_criteria.csv) — список 18 сопоставимых наборов с `suite_sha256`, версиями оценщика (`2.4.0` vs `2.3.0`) и лимитами `max_tokens`.
-- [`five_models_18_suites_summary.csv`](04-russian-vs-chinese/five_models_18_suites_summary.csv) — сводная таблица пяти моделей по 18 наборам + итоги `392`, `288` (без `no-context`/`oracle`), `52` (`BM25`) и `52` (`oracle`).
-- [`four_local_models_28_suites.csv`](04-russian-vs-chinese/four_local_models_28_suites.csv) — полная матрица четырёх локальных моделей по 28 наборам (`544` проверки).
-- [`five_models_configs_and_cable_case.json`](04-russian-vs-chinese/five_models_configs_and_cable_case.json) — параметры запуска всех пяти моделей и полные ответы/вызовы инструментов в задаче `agent.choose_cheapest` (заказ кабелей на 17,80 ₽).
+### 4. [`04-russian-vs-chinese/`](04-russian-vs-chinese/) — Российские модели против китайских (локальный стенд DGX Spark)
+- [`four_local_models_28_suites.csv`](04-russian-vs-chinese/four_local_models_28_suites.csv) — полная матрица четырёх локальных моделей (`Qwen 4 low`, `GigaChat 4`, `T-Pro 2.1`, `T-Lite 2.1`) по всем 28 наборам (`544` проверки).
+- [`four_local_models_perf_and_tokens.csv`](04-russian-vs-chinese/four_local_models_perf_and_tokens.csv) — скорость генерации на NVIDIA DGX Spark (`c=1, 2, 4, 8`), SLA (`2 с / 15 с`), медианный TTFT, расход выходных токенов, время прогона 544 проверок, число обрывов `truncated` и ошибок `http_400`, параметры `size_gb`, `n_ctx` и сборки `llama.cpp`.
+- [`five_models_configs_and_cable_case.json`](04-russian-vs-chinese/five_models_configs_and_cable_case.json) — параметры запуска и полные ответы/вызовы инструментов в задаче `agent.choose_cheapest` (заказ кабелей на 17,80 ₽).
+- [`common_18_suites_criteria.csv`](04-russian-vs-chinese/common_18_suites_criteria.csv) и [`five_models_18_suites_summary.csv`](04-russian-vs-chinese/five_models_18_suites_summary.csv) — архивные таблицы из v1 со стыковкой 18 общих наборов с облачной DeepSeek V4.1 Flash (`392` проверки).
 
 ## Быстрая проверка локально
 
