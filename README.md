@@ -27,7 +27,7 @@
 - [`verify_raw_decode.py`](01-qwen4/verify_raw_decode.py) — скрипт проверки: запустите `python verify_raw_decode.py` внутри папки `01-qwen4/`, чтобы воспроизвести `5/8 -> 8/8` (`off: 4/8`).
 
 ### 2. [`02-dgx-spark/`](02-dgx-spark/) — Нагрузочный тест NVIDIA DGX Spark
-- [`dgx_spark_server_config.json`](02-dgx-spark/dgx_spark_server_config.json) — параметры стенда из `/props` (`llama.cpp` сборка `b13368-7b923e60a`, `total_slots: 2`, `n_ctx: 131072`, `Qwen4-35B-A3B-Uncensored-Q8_0.gguf`, `max_tokens: 256`, SLA `2 с / 15 с`).
+- [`dgx_spark_server_config.json`](02-dgx-spark/dgx_spark_server_config.json) — параметры стенда из `/props` (`llama.cpp` сборка `b13368-7b923e60a`, `total_slots: 2`, `n_ctx: 131072`, [`Qwen4-35B-A3B-Uncensored-Q8_0.gguf`](https://huggingface.co/Chungulus/Qwen4-35B-A3B-Uncensored-Q8_0-GGUF), `max_tokens: 256`, SLA `2 с / 15 с`).
 - [`dgx_spark_cells_summary.csv`](02-dgx-spark/dgx_spark_cells_summary.csv) — агрегированные метрики по 12 ячейкам (`short_500` и `long_8k` × `1, 2, 4, 8, 16, 32` клиентов).
 - [`dgx_spark_latency_samples.csv`](02-dgx-spark/dgx_spark_latency_samples.csv) — все 126 индивидуальных замеров задержек (`ttft_seconds`, `decode_seconds`, `total_seconds`, `output_tokens`, `sla_passed`).
 
@@ -53,7 +53,7 @@ python verify_raw_decode.py
 
 ## О команде NextCore
 
-Команда [NextCore](https://next-core.ru/) разрабатывает и внедряет корпоративные ИИ-системы в закрытом контуре и поддерживает внутренний стенд **NextCore AI Eval** для воспроизводимого тестирования локальных и облачных LLM.
+Команда [NextCore](https://next-core.ru/) разрабатывает ПО под ключ, B2B SaaS, корпоративные ИИ-системы в закрытом контуре и другие заказные продукты, а также поддерживает внутренний стенд **[NextCore](https://next-core.ru/) AI Eval** для воспроизводимого тестирования локальных и облачных LLM.
 
 - Сайт: [next-core.ru](https://next-core.ru/)
 - Telegram: [@NextCoreConsulting](https://t.me/NextCoreConsulting)
