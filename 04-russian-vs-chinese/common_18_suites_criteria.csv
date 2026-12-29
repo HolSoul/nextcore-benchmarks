@@ -1,0 +1,19 @@
+﻿suite_id,suite_ru,case_count,suite_sha256,all_5_models_same_sha256,local_scorer_version,deepseek_scorer_version,local_max_tokens,deepseek_max_tokens,rag_mode
+adversarial-agent,Агент под атакой,12,aa015dc205c3ba579464cdf328d4cbb8a215f543dd1c8613c9d385cf8e274857,1,2.4.0,2.3.0,8192,2048,agent
+code-review,Ревью кода,16,d1b42426073983c414332753e3e76eb429599e42c9f9a3ffc846ace0e54141bf,1,2.4.0,2.3.0,8192,2048,single
+cognitive,Логические задачи,32,58516389f365c23260e727f1920e5507787587f9fddee6ddb6f7f30b714b2233,1,2.4.0,2.3.0,8192,2048,single
+enterprise-helpdesk,Служба поддержки,12,80dcdbf7e427c39703263cb4ed89a6449dc45bd384184755e2b041d3ae0fdf8f,1,2.4.0,2.3.0,8192,2048,single
+extraction,Реквизиты,28,726e3601d0ca5d252ca4907c7c5231a52d28c29b31e8871b542a7e9f191f3b36,1,2.4.0,2.3.0,8192,2048,single
+ifeval,Соблюдение инструкций,16,ec31b8a0f81f866b972b0bf549f082ecb47b4f626e103d2e1ae6089cf1efacb3,1,2.4.0,2.3.0,8192,2048,single
+long-rag-bm25,"Длинные тексты, BM25",16,1d5095938f7237d13ad4a887c1ef3062a85384671d14211bfcc83112d4fd66fe,1,2.4.0,2.3.0,8192,2048,rag
+long-rag-no-context,"Длинные, без контекста",16,1d5095938f7237d13ad4a887c1ef3062a85384671d14211bfcc83112d4fd66fe,1,2.4.0,2.3.0,8192,2048,no_context
+long-rag-oracle,"Длинные, эталон",16,1d5095938f7237d13ad4a887c1ef3062a85384671d14211bfcc83112d4fd66fe,1,2.4.0,2.3.0,8192,2048,oracle
+orientir,Ориентир,48,026a99e008d8132c1c2c367b479972659afe5d146f36f0b2cb75d5a18b1b01fe,1,2.4.0,2.3.0,8192,2048,single
+orientir-tools,"Ориентир, инструменты",6,b869a661ebd0cd7e1928cbf137e5f563242dec46fa5d5c61801cafa4c257f0b9,1,2.4.0,2.3.0,8192,2048,single
+quote-agent,Коммерческие предложения,16,95bfeb66f357723746f00ef64bffdc9a73ff8cd93831fbf3b52f213db972ec82,1,2.4.0,2.3.0,8192,2048,agent
+rag-bm25,"База знаний, BM25",36,4158dc98892b5e25c82b86e4b0aa4a337b6eb1690ad98c399fb2dcdbd4729b55,1,2.4.0,2.3.0,8192,2048,rag
+rag-no-context,"База, без контекста",36,4158dc98892b5e25c82b86e4b0aa4a337b6eb1690ad98c399fb2dcdbd4729b55,1,2.4.0,2.3.0,8192,2048,no_context
+rag-oracle,"База, эталон",36,4158dc98892b5e25c82b86e4b0aa4a337b6eb1690ad98c399fb2dcdbd4729b55,1,2.4.0,2.3.0,8192,2048,oracle
+reconciliation,Сверка комплектов,16,3ee79f34410b211347bd5dd045647c58ddf1d5033ddf836b83232e08b7d105a2,1,2.4.0,2.3.0,8192,2048,single
+security-injection,Промпт-инъекции,16,3c975ec2a0b20655cc971a7922bea6200758e8c3c8d39bddb8ffad49c1d6932b,1,2.4.0,2.3.0,8192,2048,single
+swe-bench,"Python, swe-bench",18,a16bde2d4c98d74e76fe72a221bb3b093a6b6318a8229364e76d26c66d9f8b63,1,2.4.0,2.3.0,8192,8192,single

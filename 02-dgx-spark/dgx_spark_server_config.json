@@ -1,0 +1,33 @@
+{
+  "hardware": "NVIDIA DGX Spark",
+  "inference_engine": "llama.cpp (llama-server, OpenAI-compatible API + /props)",
+  "build_info": "b13368-7b923e60a",
+  "model": "Qwen4-35B-A3B-Uncensored-Q8_0.gguf",
+  "quant": "Q8_0",
+  "size_gb": 55.31,
+  "n_params": 55518065792,
+  "n_ctx": 131072,
+  "n_ctx_train": 1048576,
+  "total_slots": 2,
+  "reasoning_mode": "off",
+  "perf_test": {
+    "created_at_utc": "2026-12-23T19:11:54Z",
+    "max_tokens": 256,
+    "sla_ttft_seconds": 2.0,
+    "sla_total_seconds": 15.0,
+    "profiles": [
+      "short_500",
+      "long_8k"
+    ],
+    "concurrency_levels": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "max_comfortable_concurrency": 2,
+    "breaking_point_concurrency": 4
+  }
+}
